@@ -1,0 +1,6 @@
+datasets>=2.18.0
+plotly>=5.24.1
+matplotlib>=3.8.0
+pandas>=2.2.2
+numpy>=1.24.3
+seaborn>=0.13.2
